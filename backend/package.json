@@ -1,0 +1,21 @@
+{
+  "name": "nexus-backend",
+  "version": "1.0.0",
+  "description": "NEXUS Local Reliability & Control Platform — Backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/t01_accept_complete.test.js tests/t02_crash_recovery.test.js tests/t03_worker_crash.test.js tests/t04_max_retries.test.js tests/t05_idempotency.test.js tests/t06_restart_retry_count.test.js tests/t07_release_rollback.test.js tests/t08_slow_worker_backlog.test.js tests/t09_backlog_recovery.test.js tests/t10_cache_disagreement.test.js tests/t11_stale_cache.test.js tests/t12_failure_injection.test.js"
+  },
+  "keywords": ["nexus", "reliability", "control-plane", "offline", "sqlite"],
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "uuid": "^10.0.0"
+  }
+}
